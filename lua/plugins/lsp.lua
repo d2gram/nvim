@@ -73,8 +73,14 @@ return {
           },
         },
       })
+
       lspconfig.csharp_ls.setup({
         cmd={ "csharp_ls" }
+      })
+
+      lspconfig.gdscript.setup({
+        cmd = { 'ncat', '127.0.0.1', '6005' },
+        filetypes = 'gdscript',
       })
 
       -- keyMapper('K', function()
