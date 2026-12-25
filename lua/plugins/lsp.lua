@@ -16,6 +16,7 @@ return {
                     "clangd",
                     "omnisharp",
                     "pyright",
+                    "r_language_server",
                 }
             })
         end
